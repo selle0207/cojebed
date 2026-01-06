@@ -1,0 +1,10 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Dossiers d'IDE (VS Code, etc.)
+.vscode/
+.idea/
+
+# Logs et fichiers temporaires
+*.log
